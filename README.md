@@ -55,6 +55,8 @@ pixi add snakemake-executor-plugin-slurm
 
 Generate partition file (**this has to be done for each cluster**):
 
+Execute inside the pixi shell:
+
 ```shell
 generate-slurm-partition-config -o partitions.yaml
 ```
