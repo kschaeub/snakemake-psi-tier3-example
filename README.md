@@ -49,6 +49,7 @@ cd snakemake-psi-tier3-example
 pixi workspace channel add bioconda
 pixi add snakemake
 pixi add snakemake-executor-plugin-slurm
+pixi add snakemake-storage-plugin-xrootd
 ```
 
 ### Cluster-specific settings
